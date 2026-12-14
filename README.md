@@ -13,6 +13,7 @@ with its record, source and rights, so nothing here is ever unsourced.
 
 | path | what |
 |---|---|
+| `fair-1933/files/` and `fair-1933/MANIFEST.json` | A Century of Progress guide plates, postcards and comparison photographs. [Records and estimated viewpoints](https://github.com/kevinrhaas/chicago/blob/dev/chicago/4d/data/traces/fairgrounds/1933/photos.json). |
 | `prairie-1904/files/<record-id>.jpg` | display derivative, long side ≤ 1400 px (≤ 2000 for maps, plates and drawings) |
 | `prairie-1904/files/<record-id>-thumb.jpg` | 400–480 px thumbnail |
 | `prairie-1904/MANIFEST.json` | every file → record id, title, source URLs, rights, sha256, bytes — generated |
