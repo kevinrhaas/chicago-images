@@ -1183,6 +1183,54 @@
       "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/3/38/Midget_Village_%28NBY_416634%29.jpg",
       "rights": "public domain",
       "rights_basis": "Wikimedia Commons identifies this postcard as public domain in the US through non-renewal. https://commons.wikimedia.org/wiki/Special:PermanentLink/1107265578"
+    },
+    "shedd-nara-23939593.jpg": {
+      "bytes": 669191,
+      "sha256": "5c3afa8d1ea97a0c359cab701ede2fd1459da2bcbb3dbf40ecb68a9c2d1c0547",
+      "record": "shedd-nara-23939593",
+      "title": "Shedd Aquarium from the air, September 29, 1933",
+      "credit": "War Department, U.S. National Archives, NAID 23939593. Via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Illinois_-_Chicago_-_NARA_-_23939593.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Illinois_-_Chicago_-_NARA_-_23939593.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Illinois_-_Chicago_-_NARA_-_23939593.jpg",
+      "rights": "public domain",
+      "rights_basis": "United States federal government work. National Archives 23939593. https://catalog.archives.gov/id/23939593"
+    },
+    "shedd-nara-23939593-thumb.jpg": {
+      "bytes": 23262,
+      "sha256": "3f6714636a9666d4ebee6928a554a09250dd21a738f597cce19f7acef65711f5",
+      "record": "shedd-nara-23939593",
+      "title": "Shedd Aquarium from the air, September 29, 1933",
+      "credit": "War Department, U.S. National Archives, NAID 23939593. Via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Illinois_-_Chicago_-_NARA_-_23939593.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Illinois_-_Chicago_-_NARA_-_23939593.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Illinois_-_Chicago_-_NARA_-_23939593.jpg",
+      "rights": "public domain",
+      "rights_basis": "United States federal government work. National Archives 23939593. https://catalog.archives.gov/id/23939593"
+    },
+    "adler-construction-1930.jpg": {
+      "bytes": 342184,
+      "sha256": "37add6be5605c9c8760203e75d92a0bc2fde9969dd93b2cf83e75404fc74ed49",
+      "record": "adler-construction-1930",
+      "title": "Adler Planetarium under construction, January 1930",
+      "credit": "Times World Wide Photos, Midweek Pictorial, January 11, 1930. Via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Adler_Planetarium_-_January_1930.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Adler_Planetarium_-_January_1930.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Adler_Planetarium_-_January_1930.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1930. The 95-year US term has expired. https://archive.org/details/sim_midweek-pictorial_1930-01-11_30_21/page/n29/mode/2up"
+    },
+    "adler-construction-1930-thumb.jpg": {
+      "bytes": 29309,
+      "sha256": "873279bcf60bf24fc205fe977af7c582963f2c37734d02a0c0fcf6fe2ffc4d15",
+      "record": "adler-construction-1930",
+      "title": "Adler Planetarium under construction, January 1930",
+      "credit": "Times World Wide Photos, Midweek Pictorial, January 11, 1930. Via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Adler_Planetarium_-_January_1930.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Adler_Planetarium_-_January_1930.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Adler_Planetarium_-_January_1930.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1930. The 95-year US term has expired. https://archive.org/details/sim_midweek-pictorial_1930-01-11_30_21/page/n29/mode/2up"
     }
   }
 }
