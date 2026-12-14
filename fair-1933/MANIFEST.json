@@ -1015,6 +1015,126 @@
       "fetched_from": "https://archive.org/download/officialpicture0chic/officialpicture0chic_jp2.zip",
       "rights": "public domain",
       "rights_basis": "Public domain. Published 1923-1963 with notice but no evidence of copyright renewal found in Stanford Copyright Renewal Database. Contact digicc@library.illinois.edu for information."
+    },
+    "loc-koss-north-1933.jpg": {
+      "bytes": 159389,
+      "sha256": "aae6d5b66911f6d1d738ee13c834cf2f21da3ca5fdf5978ba175b0436712f9f5",
+      "record": "loc-koss-north-1933",
+      "title": "Rail yards and the 12th and 18th Street bridges",
+      "credit": "Harry Koss, copyright claimant, Panorama of A Century of Progress Exposition, Chicago, 1933. Library of Congress, Prints and Photographs Division, ds.05672, via Wikimedia Commons. Detail.",
+      "catalog_url": "https://www.loc.gov/pictures/item/2007663371/",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Panorama_of_A_Century_of_Progress_Exposition%2C_Chicago%2C_1933.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Panorama_of_A_Century_of_Progress_Exposition%2C_Chicago%2C_1933.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "rights": "public domain",
+      "rights_basis": "US copyright deposit J 14198, October 30, 1933. Library of Congress reports no known restrictions on publication and no renewal found in the Copyright Office. https://commons.wikimedia.org/wiki/Special:PermanentLink/1051579578"
+    },
+    "loc-koss-north-1933-thumb.jpg": {
+      "bytes": 16635,
+      "sha256": "bd18bebb85262d2d18f0f4c6bb567dd1527e27da4325860a49a68c4a4f96c22d",
+      "record": "loc-koss-north-1933",
+      "title": "Rail yards and the 12th and 18th Street bridges",
+      "credit": "Harry Koss, copyright claimant, Panorama of A Century of Progress Exposition, Chicago, 1933. Library of Congress, Prints and Photographs Division, ds.05672, via Wikimedia Commons. Detail.",
+      "catalog_url": "https://www.loc.gov/pictures/item/2007663371/",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Panorama_of_A_Century_of_Progress_Exposition%2C_Chicago%2C_1933.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Panorama_of_A_Century_of_Progress_Exposition%2C_Chicago%2C_1933.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "rights": "public domain",
+      "rights_basis": "US copyright deposit J 14198, October 30, 1933. Library of Congress reports no known restrictions on publication and no renewal found in the Copyright Office. https://commons.wikimedia.org/wiki/Special:PermanentLink/1051579578"
+    },
+    "loc-kaufmann-23rd-1933.jpg": {
+      "bytes": 81887,
+      "sha256": "0b8ed4c1098fa4dcaf7e3c83c212ce077d233ce71d12e9d3caec2dec73192c14",
+      "record": "loc-kaufmann-23rd-1933",
+      "title": "The 23rd Street approach above the railway",
+      "credit": "Kaufmann & Fabry Co., A Century of Progress Exposition, Chicago, Ill., 1933, W-2124. Library of Congress, Prints and Photographs Division, pan.6a27910. Detail.",
+      "catalog_url": "https://www.loc.gov/pictures/item/2007663370/",
+      "image_url": "https://cdn.loc.gov/master/pnp/pan/6a27000/6a27900/6a27910u.tif",
+      "fetched_from": "https://cdn.loc.gov/master/pnp/pan/6a27000/6a27900/6a27910u.tif",
+      "rights": "public domain",
+      "rights_basis": "US copyright deposit J 14318, December 1, 1933. Library of Congress reports no known restrictions on publication and no renewal found in the Copyright Office."
+    },
+    "loc-kaufmann-23rd-1933-thumb.jpg": {
+      "bytes": 9777,
+      "sha256": "400e843f55ded0e053b9e5e0e966de83a56d39e45eca8ddac03c56a635faecc8",
+      "record": "loc-kaufmann-23rd-1933",
+      "title": "The 23rd Street approach above the railway",
+      "credit": "Kaufmann & Fabry Co., A Century of Progress Exposition, Chicago, Ill., 1933, W-2124. Library of Congress, Prints and Photographs Division, pan.6a27910. Detail.",
+      "catalog_url": "https://www.loc.gov/pictures/item/2007663370/",
+      "image_url": "https://cdn.loc.gov/master/pnp/pan/6a27000/6a27900/6a27910u.tif",
+      "fetched_from": "https://cdn.loc.gov/master/pnp/pan/6a27000/6a27900/6a27910u.tif",
+      "rights": "public domain",
+      "rights_basis": "US copyright deposit J 14318, December 1, 1933. Library of Congress reports no known restrictions on publication and no renewal found in the Copyright Office."
+    },
+    "nby-2791.jpg": {
+      "bytes": 182533,
+      "sha256": "ea04d3d4e4123ca6d21050f1562e3b7feb7cfc2c298b10d0c7bea88839b5688b",
+      "record": "nby-2791",
+      "title": "Rail exhibits and the South Entrance from the air",
+      "credit": "Chicago Aerial Survey Co., Newberry Library, CB&Q A-5-3, Record Group A-5, Box 88, Folder 4013, NBY 2791, via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_the_Century_of_Progress_International_Exposition,_Chicago_(NBY_2791).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aerial_View_of_the_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2791%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aerial_View_of_the_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "rights": "public domain",
+      "rights_basis": "PD-US-not_renewed (US), per the file-specific Commons declaration. https://commons.wikimedia.org/wiki/Special:PermanentLink/1051915364"
+    },
+    "nby-2791-thumb.jpg": {
+      "bytes": 19945,
+      "sha256": "41850208a4171f635deb8bc447bc409f798073b1831c6cf3228154ea1fde8f43",
+      "record": "nby-2791",
+      "title": "Rail exhibits and the South Entrance from the air",
+      "credit": "Chicago Aerial Survey Co., Newberry Library, CB&Q A-5-3, Record Group A-5, Box 88, Folder 4013, NBY 2791, via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_the_Century_of_Progress_International_Exposition,_Chicago_(NBY_2791).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aerial_View_of_the_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2791%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aerial_View_of_the_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "rights": "public domain",
+      "rights_basis": "PD-US-not_renewed (US), per the file-specific Commons declaration. https://commons.wikimedia.org/wiki/Special:PermanentLink/1051915364"
+    },
+    "nby-2768.jpg": {
+      "bytes": 162256,
+      "sha256": "440c401339dea2cb6d8c6d9d85e74e7fe20e3e223e2f8a6d0b103e864e5178eb",
+      "record": "nby-2768",
+      "title": "The Royal Scot and Burlington No. 3000",
+      "credit": "Photographer unidentified, Newberry Library, CB&Q A-5-3, Record Group A-5, Box 88, Folder 4011, NBY 2768, via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:The_Royal_Scot,_The_Burlington,_Century_of_Progress_International_Exposition,_Chicago_(NBY_2768).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Royal_Scot%2C_The_Burlington%2C_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2768%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Royal_Scot%2C_The_Burlington%2C_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2768%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "rights": "public domain",
+      "rights_basis": "PD-US-not_renewed (US), per the file-specific Commons declaration. https://commons.wikimedia.org/wiki/Special:PermanentLink/1050922508"
+    },
+    "nby-2768-thumb.jpg": {
+      "bytes": 19321,
+      "sha256": "56bc68167f639a1835ac8906c6a703add64f5b014cea853808f3c5becf9f4e7c",
+      "record": "nby-2768",
+      "title": "The Royal Scot and Burlington No. 3000",
+      "credit": "Photographer unidentified, Newberry Library, CB&Q A-5-3, Record Group A-5, Box 88, Folder 4011, NBY 2768, via Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:The_Royal_Scot,_The_Burlington,_Century_of_Progress_International_Exposition,_Chicago_(NBY_2768).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Royal_Scot%2C_The_Burlington%2C_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2768%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Royal_Scot%2C_The_Burlington%2C_Century_of_Progress_International_Exposition%2C_Chicago_%28NBY_2768%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "rights": "public domain",
+      "rights_basis": "PD-US-not_renewed (US), per the file-specific Commons declaration. https://commons.wikimedia.org/wiki/Special:PermanentLink/1050922508"
+    },
+    "nby-416377.jpg": {
+      "bytes": 92076,
+      "sha256": "95b2c3f605baceaf398157121646d5743216be4dfb838bf94b65d533384e0efb",
+      "record": "nby-416377",
+      "title": "Blue and white at the north entrance",
+      "credit": "Newberry Library, Grant Schmalgemeier Century of Progress Collection, COP11 (NBY 416377), via Wikimedia Commons",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Hall_Of_Science-North_Entrance_(NBY_416377).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hall_Of_Science-North_Entrance_%28NBY_416377%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hall_Of_Science-North_Entrance_%28NBY_416377%29.jpg",
+      "rights": "public domain",
+      "rights_basis": "PD-US-not_renewed (US). https://commons.wikimedia.org/wiki/Special:PermanentLink/1291034370"
+    },
+    "nby-416377-thumb.jpg": {
+      "bytes": 26872,
+      "sha256": "955dd68c4cf533a6c8045678210707aca8f60e333ca1df0ae576fc5137d4d536",
+      "record": "nby-416377",
+      "title": "Blue and white at the north entrance",
+      "credit": "Newberry Library, Grant Schmalgemeier Century of Progress Collection, COP11 (NBY 416377), via Wikimedia Commons",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Hall_Of_Science-North_Entrance_(NBY_416377).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hall_Of_Science-North_Entrance_%28NBY_416377%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hall_Of_Science-North_Entrance_%28NBY_416377%29.jpg",
+      "rights": "public domain",
+      "rights_basis": "PD-US-not_renewed (US). https://commons.wikimedia.org/wiki/Special:PermanentLink/1291034370"
     }
   }
 }
