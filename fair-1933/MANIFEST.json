@@ -554,6 +554,30 @@
       "rights": "public domain",
       "rights_basis": "University of Illinois Urbana-Champaign reports no US copyright renewal for the 1933 Official Guide. https://archive.org/metadata/officialguideboo00centu"
     },
+    "guide-general-motors.jpg": {
+      "bytes": 113718,
+      "sha256": "06140ab1dc288e6e937231aaf52782f3ef470ebbf8b6bd46cc6881d239b63dc5",
+      "record": "guide-general-motors",
+      "title": "The General Motors Building",
+      "credit": "Photographer uncredited, A Century of Progress, Official Guide, Book of the Fair (Chicago, 1933). University of Illinois Urbana-Champaign via Internet Archive.",
+      "catalog_url": "https://archive.org/details/officialguideboo00centu/page/n58/mode/1up",
+      "image_url": "https://archive.org/download/officialguideboo00centu/page/n58.jpg",
+      "fetched_from": "https://archive.org/download/officialguideboo00centu/officialguideboo00centu_jp2.zip",
+      "rights": "public domain",
+      "rights_basis": "University of Illinois Urbana-Champaign reports no US copyright renewal for the 1933 Official Guide. https://archive.org/metadata/officialguideboo00centu"
+    },
+    "guide-general-motors-thumb.jpg": {
+      "bytes": 18066,
+      "sha256": "425e02fcb05c613c69b895e7ff697887d376cccab3fa46c9513342c22d9a0b1e",
+      "record": "guide-general-motors",
+      "title": "The General Motors Building",
+      "credit": "Photographer uncredited, A Century of Progress, Official Guide, Book of the Fair (Chicago, 1933). University of Illinois Urbana-Champaign via Internet Archive.",
+      "catalog_url": "https://archive.org/details/officialguideboo00centu/page/n58/mode/1up",
+      "image_url": "https://archive.org/download/officialguideboo00centu/page/n58.jpg",
+      "fetched_from": "https://archive.org/download/officialguideboo00centu/officialguideboo00centu_jp2.zip",
+      "rights": "public domain",
+      "rights_basis": "University of Illinois Urbana-Champaign reports no US copyright renewal for the 1933 Official Guide. https://archive.org/metadata/officialguideboo00centu"
+    },
     "nby-417580.jpg": {
       "bytes": 82074,
       "sha256": "3c73363e54ddba2cb73132953dca99ecd3332282b1cfc6af1c2a2f8841e583d1",
