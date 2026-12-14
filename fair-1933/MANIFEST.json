@@ -1135,6 +1135,30 @@
       "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Hall_Of_Science-North_Entrance_%28NBY_416377%29.jpg",
       "rights": "public domain",
       "rights_basis": "PD-US-not_renewed (US). https://commons.wikimedia.org/wiki/Special:PermanentLink/1291034370"
+    },
+    "nby-417520.jpg": {
+      "bytes": 74776,
+      "sha256": "688c171aced8870e2ba8fa73cc7b99386cba2dc39b960d9865c0c3c1cdfae38f",
+      "record": "nby-417520",
+      "title": "Midway Looking South, Chicago World’s Fair",
+      "credit": "Newberry Library, Grant Schmalgemeier Century of Progress Collection, COP1832, NBY 417520. Photographer unidentified.",
+      "catalog_url": "https://collections.carli.illinois.edu/digital/collection/nby_teich/id/417520",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Midway_Looking_South%2C_Chicago_Worlds_Fair_(NBY_417520).jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Midway_Looking_South%2C_Chicago_Worlds_Fair_(NBY_417520).jpg",
+      "rights": "public domain",
+      "rights_basis": "Wikimedia Commons identifies this postcard as public domain in the US through non-renewal. https://commons.wikimedia.org/wiki/File:Midway_Looking_South,_Chicago_Worlds_Fair_(NBY_417520).jpg"
+    },
+    "nby-417520-thumb.jpg": {
+      "bytes": 24337,
+      "sha256": "e25ef7fb3c39de29260d220d5040add3ca05728d14bc5d295e3b5ad2b73633b5",
+      "record": "nby-417520",
+      "title": "Midway Looking South, Chicago World’s Fair",
+      "credit": "Newberry Library, Grant Schmalgemeier Century of Progress Collection, COP1832, NBY 417520. Photographer unidentified.",
+      "catalog_url": "https://collections.carli.illinois.edu/digital/collection/nby_teich/id/417520",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Midway_Looking_South%2C_Chicago_Worlds_Fair_(NBY_417520).jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Midway_Looking_South%2C_Chicago_Worlds_Fair_(NBY_417520).jpg",
+      "rights": "public domain",
+      "rights_basis": "Wikimedia Commons identifies this postcard as public domain in the US through non-renewal. https://commons.wikimedia.org/wiki/File:Midway_Looking_South,_Chicago_Worlds_Fair_(NBY_417520).jpg"
     }
   }
 }
