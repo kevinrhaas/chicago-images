@@ -1,6 +1,6 @@
 {
   "_doc": "Public domain plates for kevinrhaas/chicago, chicago/4d/data/traces/fairgrounds/1893/photos.json. Full plate and thumbnail generated with tools/fetch_queue.py.",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "files": {
     "official-views-1893-71.jpg": {
       "bytes": 183604,
@@ -239,6 +239,30 @@
       "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_81",
       "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/081.jpg",
       "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/081.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "official-views-1893-23.jpg": {
+      "bytes": 282012,
+      "sha256": "e2a3bdef47ba50d7fee52898bfac0e9fb6c6d932c4cbf551bcca41768870177d",
+      "record": "official-views-1893-23",
+      "title": "Administration Building from the Grand Basin",
+      "credit": "C. D. Arnold and H. D. Higinbotham, Official Views of the World’s Columbian Exposition, plate 23 (1893). Project Gutenberg.",
+      "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_23",
+      "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/023.jpg",
+      "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/023.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "official-views-1893-23-thumb.jpg": {
+      "bytes": 26300,
+      "sha256": "c79a0c4530aaad1c1eb366cca0d101dd6461ab83c0e8212b898acae38efe5d2f",
+      "record": "official-views-1893-23",
+      "title": "Administration Building from the Grand Basin",
+      "credit": "C. D. Arnold and H. D. Higinbotham, Official Views of the World’s Columbian Exposition, plate 23 (1893). Project Gutenberg.",
+      "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_23",
+      "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/023.jpg",
+      "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/023.jpg",
       "rights": "public domain",
       "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
     }
