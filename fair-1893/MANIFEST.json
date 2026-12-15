@@ -265,6 +265,126 @@
       "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/023.jpg",
       "rights": "public domain",
       "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "jackson-1893-republic.jpg": {
+      "bytes": 218294,
+      "sha256": "a3987b37ca4be84188aa996439a8fcf8afb775630ea0b6b56f832aba582f6c39",
+      "record": "jackson-1893-republic",
+      "title": "The Republic and the Peristyle",
+      "credit": "William Henry Jackson, 1893. Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Statue_of_the_Republic,_William_Henry_Jackson,_1893_%28cropped%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Statue_of_the_Republic%2C_William_Henry_Jackson%2C_1893_%28cropped%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Statue_of_the_Republic%2C_William_Henry_Jackson%2C_1893_%28cropped%29.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. William Henry Jackson died in 1942."
+    },
+    "jackson-1893-republic-thumb.jpg": {
+      "bytes": 21139,
+      "sha256": "b05c2c18e398d604b3bdf0c72c85406e1b3127a1efa2c0c302013b9c6cebec5b",
+      "record": "jackson-1893-republic",
+      "title": "The Republic and the Peristyle",
+      "credit": "William Henry Jackson, 1893. Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:Statue_of_the_Republic,_William_Henry_Jackson,_1893_%28cropped%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Statue_of_the_Republic%2C_William_Henry_Jackson%2C_1893_%28cropped%29.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Statue_of_the_Republic%2C_William_Henry_Jackson%2C_1893_%28cropped%29.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. William Henry Jackson died in 1942."
+    },
+    "official-views-1893-17.jpg": {
+      "bytes": 258128,
+      "sha256": "8579a76686f16456d36b2ef9acbbaf9508d9ee92adc7c3f7959cc09df20f99ad",
+      "record": "official-views-1893-17",
+      "title": "Looking west from the Peristyle",
+      "credit": "C. D. Arnold and H. D. Higinbotham, Official Views of the World’s Columbian Exposition, plate 17 (1893). Project Gutenberg.",
+      "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_17",
+      "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/017.jpg",
+      "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/017.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "official-views-1893-17-thumb.jpg": {
+      "bytes": 24271,
+      "sha256": "805d3afe70a40b126a48f6586a5e5c81569ca670b4c08c5a144995344a5505d7",
+      "record": "official-views-1893-17",
+      "title": "Looking west from the Peristyle",
+      "credit": "C. D. Arnold and H. D. Higinbotham, Official Views of the World’s Columbian Exposition, plate 17 (1893). Project Gutenberg.",
+      "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_17",
+      "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/017.jpg",
+      "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/017.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "jackson-1893-columbian-fountain.jpg": {
+      "bytes": 182288,
+      "sha256": "8a655bda6278fbf5e8bed252754748c07eb32fab7751c513b16af1d3365aa28b",
+      "record": "jackson-1893-columbian-fountain",
+      "title": "The Columbian Fountain from the south",
+      "credit": "William Henry Jackson, 1893. Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:MacMonnies%27_Fountain,_From_The_South,_William_Henry_Jackson,_1893.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MacMonnies%27_Fountain%2C_From_The_South%2C_William_Henry_Jackson%2C_1893.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MacMonnies%27_Fountain%2C_From_The_South%2C_William_Henry_Jackson%2C_1893.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. William Henry Jackson died in 1942."
+    },
+    "jackson-1893-columbian-fountain-thumb.jpg": {
+      "bytes": 18998,
+      "sha256": "6b0abb84dc24383bcd082a1cec167a536fe7bfc2e9dac2bf1b90d63d581edce7",
+      "record": "jackson-1893-columbian-fountain",
+      "title": "The Columbian Fountain from the south",
+      "credit": "William Henry Jackson, 1893. Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:MacMonnies%27_Fountain,_From_The_South,_William_Henry_Jackson,_1893.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MacMonnies%27_Fountain%2C_From_The_South%2C_William_Henry_Jackson%2C_1893.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MacMonnies%27_Fountain%2C_From_The_South%2C_William_Henry_Jackson%2C_1893.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. William Henry Jackson died in 1942."
+    },
+    "official-views-1893-24.jpg": {
+      "bytes": 281543,
+      "sha256": "366a187edf55da0ddf3a623ce6df47bde1138d320bd40232c4aa246d7dcd8eb5",
+      "record": "official-views-1893-24",
+      "title": "The fountain at the head of the Basin",
+      "credit": "C. D. Arnold and H. D. Higinbotham, Official Views of the World’s Columbian Exposition, plate 24 (1893). Project Gutenberg.",
+      "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_24",
+      "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/024.jpg",
+      "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/024.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "official-views-1893-24-thumb.jpg": {
+      "bytes": 28103,
+      "sha256": "6cdccc0d1ea551b98238a4895ea7d208f01fbafd89c00a93d44ff90ada4388a7",
+      "record": "official-views-1893-24",
+      "title": "The fountain at the head of the Basin",
+      "credit": "C. D. Arnold and H. D. Higinbotham, Official Views of the World’s Columbian Exposition, plate 24 (1893). Project Gutenberg.",
+      "catalog_url": "https://www.gutenberg.org/files/22847/22847-h/22847-h.htm#PLATE_24",
+      "image_url": "https://www.gutenberg.org/files/22847/22847-h/images/024.jpg",
+      "fetched_from": "https://www.gutenberg.org/files/22847/22847-h/images/024.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. US copyright has expired. Project Gutenberg ebook 22847, https://www.gutenberg.org/ebooks/22847"
+    },
+    "jackson-1893-lion-fountain.jpg": {
+      "bytes": 163500,
+      "sha256": "72756a1ae631e2197223e21c29f4a8bc0cf6ea10bb1d7caa61e1a162afbf0060",
+      "record": "jackson-1893-lion-fountain",
+      "title": "Looking north from the Colonnade",
+      "credit": "William Henry Jackson, 1893. Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:View_North_and_Colennade_Obelisk,_William_Henry_Jackson,_1893.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/View_North_and_Colennade_Obelisk,_William_Henry_Jackson,_1893.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/7/71/View_North_and_Colennade_Obelisk,_William_Henry_Jackson,_1893.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. William Henry Jackson died in 1942."
+    },
+    "jackson-1893-lion-fountain-thumb.jpg": {
+      "bytes": 17227,
+      "sha256": "8b75a746a1804d30924e9b14c10e16bd38395d7cdac69428a594ddd3ed62a0e0",
+      "record": "jackson-1893-lion-fountain",
+      "title": "Looking north from the Colonnade",
+      "credit": "William Henry Jackson, 1893. Wikimedia Commons.",
+      "catalog_url": "https://commons.wikimedia.org/wiki/File:View_North_and_Colennade_Obelisk,_William_Henry_Jackson,_1893.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/View_North_and_Colennade_Obelisk,_William_Henry_Jackson,_1893.jpg",
+      "fetched_from": "https://upload.wikimedia.org/wikipedia/commons/7/71/View_North_and_Colennade_Obelisk,_William_Henry_Jackson,_1893.jpg",
+      "rights": "public domain",
+      "rights_basis": "Published in the United States in 1893. William Henry Jackson died in 1942."
     }
   }
 }
